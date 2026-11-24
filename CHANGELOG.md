@@ -37,7 +37,7 @@
 
 ### Breaking changes
 
-These are compile-time changes to the data types (`fhirR3`, `fhirR4`, `IfhirR4`, `fhirR5`), which have no runtime behaviour.
+These are compile-time changes to the data types (`fhirR3`, `fhirR4`, `IfhirR4`, `fhirR5`), which have no runtime behaviour. [MIGRATION.md](MIGRATION.md) has before and after examples for each of them.
 
 All:
 

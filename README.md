@@ -29,7 +29,7 @@ patient.validate(); // [] when the resource is valid
 
 The model classes are large, so each FHIR version has its own entry point and an application only bundles what it imports. See [Entry points and bundle size](GETTINGSTARTED.md#entry-points-and-bundle-size).
 
-Upgrading from 2.x? See the 3.0.0 entry in the [changelog](CHANGELOG.md) for what changed in the data types.
+Upgrading from 2.x? The [migration guide](MIGRATION.md) shows how to update your code, and the 3.0.0 entry in the [changelog](CHANGELOG.md) lists every change.
 
 #### Table of Contents
 
